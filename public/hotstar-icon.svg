@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Hotstar">
+  <defs>
+    <linearGradient id="hs-star" x1="20" y1="4" x2="44" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#F2ECFF"/>
+      <stop offset="1" stop-color="#DBC9FF"/>
+    </linearGradient>
+    <radialGradient id="hs-glow" cx="32" cy="30" r="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B44BE0" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#E5197A" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#E5197A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="30" r="30" fill="url(#hs-glow)"/>
+  <g transform="rotate(-10 32 32)">
+    <path d="M32 1
+             C 33.7 26.5, 37.4 30.8, 59 32
+             C 37.4 33.2, 33.7 37, 32 57
+             C 30.6 37, 26.6 33.2, 6 32
+             C 26.6 30.8, 30.6 26.5, 32 1 Z"
+          fill="url(#hs-star)"/>
+  </g>
+</svg>

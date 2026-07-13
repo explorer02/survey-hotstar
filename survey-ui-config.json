@@ -1,0 +1,401 @@
+{
+  "version": "1.0",
+  "instanceId": "eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJBY2Nlc3MgVG9rZW4gR2VuZXJhdGVkIEJ5IFNwcmlua2xyIiwiaXNDZm1TdXJ2ZXkiOnRydWUsInN1cnZleUlkIjoiNmE1NGNlZmMwYmNlZTJkMzNjZGUxMjUzIiwiaXNzIjoiU1BSSU5LTFIiLCJ0eXAiOiJKV1QiLCJzdXJ2ZXlNb2RlIjoiU1RBTkRBUkQiLCJzdXJ2ZXlBdXRoZW50aWNhdGlvblN0YXRlIjoiTk9UX1JFUVVJUkVEIiwiZGlzdHJpYnV0aW9uRW50aXR5SWQiOiI2YTU0ZDE3MjBiY2VlMmQzM2NkZTRjN2EiLCJhdWQiOiJTUFJJTktMUiIsIm5iZiI6MTc4Mzk0MjMzOCwic2NvcGUiOlsiUkVBRCIsIldSSVRFIl0sInN0YXRpY1N1cnZleSI6InRydWUiLCJzdXJ2ZXlSZXNwb25kZXJTblR5cGUiOiJFWFRFUk5BTF9BUFBMSUNBVElPTiIsInN1cnZleUxhbmd1YWdlIjoiZW4iLCJwYXJ0bmVySWQiOjkwMDQsInRva2VuVHlwZSI6IkFDQ0VTUyIsImF1dGhUeXBlIjoiU1VSVkVZX1JFU1BPTlNFIiwiaWF0IjoxNzgzOTQzNTM4LCJqdGkiOiJzcHJpbmtsciJ9.FMkhSF5mVMkgunquzrQxRG7HfvRBlQsy-ZzCh8WnBQWgRGHl8YbG98R1jU9NxqZIaIUbBqrfZk8FzGZ1q1CZYfjb2802oA0BB7ciPFlTFIKE8a1y53efkspTsxw7oYQWF50m-XrF6bBhcTEpeE780BkEAEGY-yvMrVMIEOLGCZuPGhTrwTRLJReANwIS83HnG0cXcb4mVmNUN6ylGs5lBklB67nEszTFER9F2zM49NmFugxuXZR7KK_vy8Ab996Y-RLFG2xEeqfJE0L6XvVbJ7dPCAazmeZNbswlPBPpawCYiDklRmuzh_TqUBYi0TjL9gWbfv0CDEbC0tlK1JkPpw",
+  "surveyTypes": [
+    "NPS_SCALE",
+    "CSAT_MATRIX",
+    "MCQ",
+    "SLIDER_MATRIX",
+    "CFM_MATRIX"
+  ],
+  "global": {
+    "surveyTitle": "Hotstar",
+    "companyName": "Hotstar",
+    "browserTabTitle": "Hotstar Survey",
+    "thankYouMessage": "Thank you for your feedback!",
+    "logo": {
+      "fileName": "hotstar-icon.svg",
+      "url": null
+    },
+    "header": {
+      "height": 64,
+      "logoBoxWidth": 120,
+      "logoBoxHeight": 120,
+      "logoPadding": 10,
+      "logoBoxBackgroundColor": "transparent",
+      "logoPlacement": "left",
+      "showCompanyName": true,
+      "companyNamePlacement": "left",
+      "companyNameFontSize": 18,
+      "companyNameFontWeight": 600,
+      "companyNameColor": "#E8ECF8",
+      "showDescription": false,
+      "descriptionText": "",
+      "descriptionFontSize": 14,
+      "descriptionColor": "#6B7280",
+      "descriptionBackgroundColor": "transparent",
+      "backgroundColor": "#14091F",
+      "shadowEnabled": true,
+      "borderBottomColor": "#2A1740",
+      "contentPaddingX": 40
+    },
+    "footer": {
+      "backgroundColor": "#0A0610",
+      "textColor": "#9CA3AF",
+      "linkColor": "#9CA3AF",
+      "linkHoverColor": "#FFFFFF",
+      "showLogo": true,
+      "logoWidth": 120,
+      "logoHeight": 32,
+      "logoBoxBackgroundColor": "transparent",
+      "logoPlacement": "left",
+      "copyrightText": "\u00a9 Hotstar",
+      "layout": "row",
+      "paddingY": 22,
+      "paddingX": 40,
+      "linkColumns": [
+        {
+          "show": true,
+          "heading": "Company",
+          "links": [
+            {
+              "label": "Terms of Use",
+              "url": "https://www.hotstar.com/in/terms-of-use"
+            },
+            {
+              "label": "Privacy Policy",
+              "url": "https://www.hotstar.com/in/privacy"
+            }
+          ]
+        },
+        {
+          "show": true,
+          "heading": "Resources",
+          "links": [
+            {
+              "label": "Help & Support",
+              "url": "https://www.hotstar.com/in/help"
+            }
+          ]
+        },
+        {
+          "show": false,
+          "heading": "",
+          "links": []
+        }
+      ],
+      "social": {
+        "showLinkedIn": false,
+        "linkedInUrl": "",
+        "showInstagram": false,
+        "instagramUrl": "",
+        "showX": false,
+        "xUrl": ""
+      },
+      "contactSupport": {
+        "show": false,
+        "phone": "",
+        "email": ""
+      }
+    },
+    "theme": {
+      "pageBackground": "#0A0610",
+      "cardBackground": "rgba(26,14,40,0.66)",
+      "cardBorderColor": "#3A2352",
+      "cardPadding": 24,
+      "cardShadowEnabled": true,
+      "selectedBackground": "#2A1240",
+      "zebraRowColor": "rgba(255,255,255,0.03)",
+      "validationBorder": "#F87171",
+      "validationBackground": "#FEE2E2",
+      "tooltipBackground": "#1C0E2C",
+      "progressTrackHeight": 12,
+      "progressTrackColor": "#231436",
+      "progressFillColor": "#E5197A",
+      "stickyChromePaddingTop": 16,
+      "stickyChromePaddingBottom": 20,
+      "languageSelectorBackground": "#1A0E2A",
+      "languageSelectorTextColor": "#8A5CFF",
+      "languageSelectorBorderColor": "#3A2352",
+      "cardShadowColor": "rgba(3,6,20,0.7)",
+      "cardShadowBlur": 24,
+      "cardShadowOffsetY": 8,
+      "selectionAccent": "#8A5CFF",
+      "cellSelectedColor": "#E5197A",
+      "focusRingColor": "#E5197A",
+      "questionTitleColor": "#E8ECF8",
+      "requiredColor": "#000000",
+      "inputFocusGlow": "rgba(226, 0, 116, 0.1)"
+    },
+    "scale": {
+      "starColor": "#FBBF24",
+      "numberedTextColor": "#FFFFFF",
+      "numberLabelMode": "monochrome",
+      "monochromeNumberColor": "#2A1A44",
+      "individualNumberColors": [
+        "#e2001a",
+        "#e4251b",
+        "#ec610a",
+        "#f18b00",
+        "#f7b200",
+        "#fcd900",
+        "#d2dc00",
+        "#9fca00",
+        "#6bb300",
+        "#339a00",
+        "#008000"
+      ]
+    },
+    "layout": {
+      "showHeader": false,
+      "showFooter": false,
+      "showProgressBar": false,
+      "showLanguageSwitcher": true,
+      "showQuestionNumbers": true,
+      "width": "wide",
+      "borderStyle": "rounded",
+      "fontStyle": "modern",
+      "contentBackgroundColor": "transparent",
+      "contentPadding": 32
+    },
+    "buttons": {
+      "next": "Next",
+      "back": "Back",
+      "submit": "Submit"
+    },
+    "colorScheme": {
+      "primary": "#E5197A",
+      "secondary": "#2A1240",
+      "accent": "#8A5CFF",
+      "background": "#0A0610",
+      "text": "#E8ECF8",
+      "buttonText": "#FFFFFF"
+    },
+    "colorSource": "custom",
+    "typography": {
+      "fontFamily": "Space Grotesk Variable, Space Grotesk, Inter, sans-serif",
+      "headingWeight": 700
+    },
+    "motion": {
+      "enabled": true,
+      "durationMs": 300
+    }
+  },
+  "questionTypes": {
+    "MCQ": {
+      "cardStyle": "outlined",
+      "selectedAccent": "#E5197A",
+      "optionGap": 8,
+      "borderRadius": 12,
+      "cardPadding": 16,
+      "selectedBackground": "#2A1240",
+      "hoverBorderColor": "#8A5CFF",
+      "optionStyle": "outlined",
+      "optionPadding": 16,
+      "filledOptionBg": "#1A0E2A"
+    },
+    "NPS_SCALE": {
+      "buttonStyle": "numbered",
+      "selectedFill": "#3A0E38",
+      "labelColor": "#E8ECF8",
+      "trackBarColor": "#1A0E2A",
+      "trackHighlightColor": "#2A1A44",
+      "cellSize": 40,
+      "cellGap": 4,
+      "hintMinText": "Not at all likely",
+      "hintMaxText": "Extremely likely",
+      "hintLabelColor": "#98A2C3",
+      "hintLabelBgColor": "transparent",
+      "numberLabelMode": "monochrome",
+      "monochromeNumberColor": "#2A1A44",
+      "individualNumberColors": [
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#F59E0B",
+        "#F59E0B",
+        "#10B981",
+        "#10B981"
+      ]
+    },
+    "SLIDER_MATRIX": {
+      "trackColor": "#E5197A",
+      "thumbColor": "#8A5CFF",
+      "tickColor": "#5F6B93",
+      "rowLabelWidth": 180,
+      "statementRowGap": 8,
+      "rowBandColor": "#1A0E2A",
+      "tickBadgeSize": 28,
+      "hintMinText": "Label 1",
+      "hintMaxText": "Label 2",
+      "hintLabelColor": "#98A2C3",
+      "hintLabelBgColor": "transparent",
+      "columnLabelColor": "#98A2C3",
+      "columnLabelBgColor": "transparent",
+      "numberLabelMode": "monochrome",
+      "monochromeNumberColor": "#2A1A44",
+      "individualNumberColors": [
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#F59E0B",
+        "#F59E0B",
+        "#10B981",
+        "#10B981"
+      ],
+      "tickLabelColor": "#4B5563",
+      "tickLabelBgColor": "transparent"
+    },
+    "TEXTFIELD": {
+      "inputRadius": 10,
+      "focusRing": "#E5197A",
+      "borderColor": "#3A2352",
+      "inputPadding": 12,
+      "inputHeight": 44,
+      "placeholderColor": "#5F6B93",
+      "defaultPlaceholder": "Your answer"
+    },
+    "CFM_MATRIX": {
+      "rowLabelWidth": 180,
+      "cellSelectedColor": "#000000",
+      "headerStyle": "bold",
+      "bipolarColumnWidthPercent": 25,
+      "carouselDotColor": "#000000",
+      "cellPadding": 8,
+      "statementRowGap": 8,
+      "columnLabelColor": "#4B5563",
+      "columnLabelBgColor": "transparent"
+    },
+    "CSAT_MATRIX": {
+      "rowLabelWidth": 180,
+      "cellSelectedColor": "#000000",
+      "headerStyle": "bold",
+      "bipolarColumnWidthPercent": 25,
+      "carouselDotColor": "#000000",
+      "cellPadding": 8,
+      "statementRowGap": 8,
+      "accentColor": "#F59E0B",
+      "emojiSize": 24,
+      "unselectedOpacity": 0.5,
+      "numberedTextColor": "#FFFFFF",
+      "selectedRingColor": "#000000",
+      "cellSize": 40,
+      "tooltipBg": "#1F2937",
+      "graphicsTrackColor": "#E5E7EB",
+      "graphicsThumbColor": "#000000",
+      "columnLabelColor": "#4B5563",
+      "columnLabelBgColor": "transparent",
+      "hintMinText": "Not at all likely",
+      "hintMaxText": "Extremely likely",
+      "hintLabelColor": "#6B7280",
+      "hintLabelBgColor": "transparent",
+      "numberLabelMode": "monochrome",
+      "monochromeNumberColor": "#1A1F36",
+      "individualNumberColors": [
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#F59E0B",
+        "#F59E0B",
+        "#10B981",
+        "#10B981"
+      ]
+    },
+    "RATING_MATRIX": {
+      "starColor": "#F59E0B",
+      "badgeColor": "#000000",
+      "rowLabelWidth": 180,
+      "statementRowGap": 8,
+      "unselectedStarOpacity": 0.5,
+      "numberedTextColor": "#FFFFFF",
+      "graphicsTrackColor": "#E5E7EB",
+      "graphicsThumbColor": "#000000",
+      "columnLabelColor": "#4B5563",
+      "columnLabelBgColor": "transparent",
+      "hintMinText": "Not at all likely",
+      "hintMaxText": "Extremely likely",
+      "hintLabelColor": "#6B7280",
+      "hintLabelBgColor": "transparent",
+      "numberLabelMode": "monochrome",
+      "monochromeNumberColor": "#1A1F36",
+      "individualNumberColors": [
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#000000",
+        "#F59E0B",
+        "#F59E0B",
+        "#10B981",
+        "#10B981"
+      ],
+      "emojiSize": 24
+    },
+    "FILE_UPLOAD": {
+      "dropzoneStyle": "dashed",
+      "accentColor": "#D1D5DB",
+      "dropzonePadding": 40,
+      "borderColor": "#D1D5DB",
+      "dropzoneFillColor": "#F9FAFB",
+      "iconColor": "#9CA3AF"
+    },
+    "TEXT_AND_MEDIA": {
+      "mediaMaxWidth": 100,
+      "mediaRadius": 8,
+      "captionColor": "#6B7280",
+      "captionSize": 14
+    },
+    "HEATMAP": {
+      "pinColor": "#F97316",
+      "pinSize": 16,
+      "pinBorderColor": "#FFFFFF",
+      "overlayOpacity": 0
+    },
+    "RANK_ORDER": {
+      "drag": {
+        "itemBg": "#FFFFFF",
+        "rankBadgeColor": "#000000",
+        "rankBadgeBg": "#F3F4F6",
+        "dragHandleColor": "#9CA3AF",
+        "optionBorderColor": "#E5E5E5",
+        "itemPadding": 12,
+        "itemGap": 8
+      },
+      "dropdown": {
+        "selectBorderColor": "#D1D5DB"
+      }
+    }
+  },
+  "placeholders": {
+    "firstName": "Alex",
+    "lastName": "Customer",
+    "email": "alex@example.com"
+  },
+  "customFields": {},
+  "debug": {
+    "enabled": false,
+    "sampleAnswers": {}
+  },
+  "partialSave": {
+    "enabled": false,
+    "debounceMs": 1500
+  },
+  "deploy": {
+    "target": "aws",
+    "autoDeploy": false
+  }
+}
