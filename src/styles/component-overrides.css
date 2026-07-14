@@ -41,8 +41,6 @@ body {
 
 .space-header {
   background: color-mix(in srgb, var(--cfm-header-bg, #14091f) 72%, transparent);
-  backdrop-filter: blur(14px) saturate(1.2);
-  -webkit-backdrop-filter: blur(14px) saturate(1.2);
 }
 
 .space-header::after {
@@ -154,9 +152,9 @@ body {
    and the progress row, so question text scrolling underneath is blurred/
    dimmed behind it instead of colliding with the progress bar. */
 .space-sticky-chrome {
-  background: color-mix(in srgb, var(--cfm-header-bg, #14091f) 82%, transparent);
-  backdrop-filter: blur(16px) saturate(1.3);
-  -webkit-backdrop-filter: blur(16px) saturate(1.3);
+  /* Near-opaque instead of a blur — the blur re-composited every scroll frame
+     and was a major source of jank on low-end devices. */
+  background: color-mix(in srgb, var(--cfm-header-bg, #14091f) 97%, transparent);
 }
 
 /* Accent hairline marks the bottom edge of the whole pane (below the progress
@@ -397,14 +395,12 @@ body {
   padding: clamp(24px, 4vw, 40px);
   border-radius: 18px;
   border: 1px solid var(--cfm-card-border-color, #3a2352);
-  background: var(--cfm-card-bg, rgba(13, 18, 38, 0.66));
+  /* Opaque enough to read without a (costly) backdrop blur behind it. */
+  background: #150c22;
   box-shadow: var(--cfm-card-shadow, 0 8px 24px rgba(3, 6, 20, 0.7));
-  backdrop-filter: blur(14px) saturate(1.25);
-  -webkit-backdrop-filter: blur(14px) saturate(1.25);
   transition:
-    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
-    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 0.35s ease;
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .space-question-card:hover {
@@ -820,22 +816,11 @@ body {
 }
 
 [data-cfm-btn-start] {
-  animation: space-beacon 2.6s ease-in-out infinite;
-}
-
-@keyframes space-beacon {
-  0%,
-  100% {
-    box-shadow:
-      0 6px 22px color-mix(in srgb, var(--cfm-primary) 45%, transparent),
-      inset 0 1px 0 rgba(255, 255, 255, 0.25);
-  }
-  50% {
-    box-shadow:
-      0 6px 30px color-mix(in srgb, var(--cfm-primary) 70%, transparent),
-      0 0 30px color-mix(in srgb, var(--cfm-accent) 26%, transparent),
-      inset 0 1px 0 rgba(255, 255, 255, 0.25);
-  }
+  /* Static glow — an infinite box-shadow animation here repainted every frame. */
+  box-shadow:
+    0 6px 26px color-mix(in srgb, var(--cfm-primary) 55%, transparent),
+    0 0 26px color-mix(in srgb, var(--cfm-accent) 20%, transparent),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
 }
 
 .space-btn-ghost {
@@ -934,6 +919,47 @@ body {
   font-variant-numeric: tabular-nums;
   box-shadow: none !important;
   justify-content: center;
+}
+
+/* Clickable scale numbers (single-row sliders) — tap a number to set it. */
+button.cfm-slider-tick-badge {
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    border-color 0.15s ease,
+    background 0.15s ease,
+    color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+button.cfm-slider-tick-badge:hover {
+  border-color: color-mix(in srgb, var(--cfm-accent) 60%, transparent) !important;
+  background: color-mix(in srgb, var(--cfm-accent) 16%, transparent) !important;
+  color: #fff !important;
+  transform: translateY(-2px);
+}
+
+button.cfm-slider-tick-badge:focus-visible {
+  outline: 2px solid var(--cfm-accent, #8a5cff);
+  outline-offset: 2px;
+}
+
+.cfm-slider-tick-badge--selected,
+button.cfm-slider-tick-badge--selected:hover {
+  border-color: transparent !important;
+  background: linear-gradient(96deg, #1f6fe5 0%, #a52bae 55%, #ef1e67 100%) !important;
+  color: #fff !important;
+  box-shadow: 0 4px 16px rgba(180, 34, 120, 0.5) !important;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button.cfm-slider-tick-badge {
+    transition: none;
+  }
+  button.cfm-slider-tick-badge:hover {
+    transform: none;
+  }
 }
 
 /* ---------- Orbit loader ---------- */
@@ -1174,9 +1200,7 @@ body {
 .space-footer {
   position: relative;
   margin-top: 48px;
-  background: color-mix(in srgb, var(--cfm-footer-bg, #0a0610) 60%, transparent);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: color-mix(in srgb, var(--cfm-footer-bg, #0a0610) 92%, transparent);
 }
 
 .space-footer::before {
@@ -1598,8 +1622,6 @@ html {
 .hs-header-chip {
   border-color: rgba(255, 255, 255, 0.14);
   background: rgba(255, 255, 255, 0.06);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
 }
 
 .hs-header-chip-star {
@@ -1672,9 +1694,7 @@ html {
   align-items: center;
   gap: 22px;
   padding: 18px 0 22px;
-  background: linear-gradient(180deg, rgba(20, 9, 31, 0.55), rgba(10, 6, 16, 0.15));
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: linear-gradient(180deg, rgba(18, 8, 28, 0.9), rgba(10, 6, 16, 0.72));
   border-right: 1px solid rgba(255, 255, 255, 0.05);
   pointer-events: none;
 }

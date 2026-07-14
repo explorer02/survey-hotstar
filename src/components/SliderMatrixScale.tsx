@@ -61,6 +61,16 @@ export function SliderMatrixScale({ question, selectedValue = {}, onSelect }: Sl
     if ((!labels || labels.length === 0) && tickValues.length === 0) {
       return null;
     }
+    // The scale numbers are a shared header, so they map to a value only when
+    // there is a single slider row (the common case). Clicking a number sets
+    // that row's answer — same wiring as dragging the slider.
+    const clickRow = statementRows.length === 1 ? statementRows[0] : null;
+    const clickRowVal = clickRow ? selectedValue[clickRow.id] : undefined;
+    const setFromTick = (v: number) => {
+      if (clickRow) handleSliderChange(clickRow.id, v);
+    };
+    const isTickSelected = (v: number) =>
+      clickRow != null && typeof clickRowVal === 'number' && Math.round(clickRowVal) === Math.round(v);
     return (
       <div style={{
         display: 'flex', width: '100%', marginBottom: '4px', alignItems: 'flex-end',
@@ -111,28 +121,41 @@ export function SliderMatrixScale({ question, selectedValue = {}, onSelect }: Sl
                       <div style={{ wordBreak: 'break-word', textAlign: 'center', lineHeight: '1.2', fontWeight: 500, fontSize: '13px', ...sliderTickLabelStyle() }}>
                         {tv.label}
                       </div>
-                    ) : (
-                      <div
-                        data-cfm-slider-tick-badge={idx}
-                        className={`cfm-slider-tick-badge${
-                          idx === 0 || idx === tickValues.length - 1 || idx === Math.floor((tickValues.length - 1) / 2)
-                            ? ' cfm-slider-tick-badge--key'
-                            : ''
-                        }`}
-                        style={{
+                    ) : (() => {
+                      const isKey =
+                        idx === 0 ||
+                        idx === tickValues.length - 1 ||
+                        idx === Math.floor((tickValues.length - 1) / 2);
+                      const badgeCls = `cfm-slider-tick-badge${isKey ? ' cfm-slider-tick-badge--key' : ''}${
+                        isTickSelected(tv.value) ? ' cfm-slider-tick-badge--selected' : ''
+                      }`;
+                      const badgeStyle: React.CSSProperties = {
                         backgroundColor: `var(--cfm-slider-number-color-${idx}, #9ca3af)`,
                         color: 'white', padding: '4px 8px', borderRadius: '4px',
                         fontWeight: 600, wordBreak: 'break-word', textAlign: 'center', lineHeight: '1.2',
                         boxShadow: '0 1px 2px rgba(0,0,0,0.1)',
                         minWidth: 'var(--cfm-slider-tick-size, 28px)',
                         minHeight: 'var(--cfm-slider-tick-size, 28px)',
-                        display: 'inline-flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                      }}>
-                        {tv.label}
-                      </div>
-                    )}
+                        display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
+                      };
+                      return clickRow ? (
+                        <button
+                          type="button"
+                          data-cfm-slider-tick-badge={idx}
+                          className={badgeCls}
+                          aria-pressed={isTickSelected(tv.value)}
+                          aria-label={`Set to ${String(tv.label).replace(/<[^>]*>/g, '')}`}
+                          onClick={() => setFromTick(tv.value)}
+                          style={{ ...badgeStyle, border: 'none', cursor: 'pointer' }}
+                        >
+                          {tv.label}
+                        </button>
+                      ) : (
+                        <div data-cfm-slider-tick-badge={idx} className={badgeCls} style={badgeStyle}>
+                          {tv.label}
+                        </div>
+                      );
+                    })()}
                   </div>
                 );
               })
